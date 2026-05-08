@@ -1,0 +1,29 @@
+C:\Users\user\Desktop\Vladislav11\RPGame 2\RPGame 2\bin\Debug\net8.0\RPGame 2.exe
+C:\Users\user\Desktop\Vladislav11\RPGame 2\RPGame 2\bin\Debug\net8.0\RPGame 2.deps.json
+C:\Users\user\Desktop\Vladislav11\RPGame 2\RPGame 2\bin\Debug\net8.0\RPGame 2.runtimeconfig.json
+C:\Users\user\Desktop\Vladislav11\RPGame 2\RPGame 2\bin\Debug\net8.0\RPGame 2.dll
+C:\Users\user\Desktop\Vladislav11\RPGame 2\RPGame 2\bin\Debug\net8.0\RPGame 2.pdb
+C:\Users\user\Desktop\Vladislav11\RPGame 2\RPGame 2\obj\Debug\net8.0\RPGame 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Vladislav11\RPGame 2\RPGame 2\obj\Debug\net8.0\RPGame 2.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Vladislav11\RPGame 2\RPGame 2\obj\Debug\net8.0\RPGame 2.AssemblyInfo.cs
+C:\Users\user\Desktop\Vladislav11\RPGame 2\RPGame 2\obj\Debug\net8.0\RPGame 2.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Vladislav11\RPGame 2\RPGame 2\obj\Debug\net8.0\RPGame 2.dll
+C:\Users\user\Desktop\Vladislav11\RPGame 2\RPGame 2\obj\Debug\net8.0\refint\RPGame 2.dll
+C:\Users\user\Desktop\Vladislav11\RPGame 2\RPGame 2\obj\Debug\net8.0\RPGame 2.pdb
+C:\Users\user\Desktop\Vladislav11\RPGame 2\RPGame 2\obj\Debug\net8.0\RPGame 2.genruntimeconfig.cache
+C:\Users\user\Desktop\Vladislav11\RPGame 2\RPGame 2\obj\Debug\net8.0\ref\RPGame 2.dll
+C:\Users\user\Desktop\Vladislav11\RPGame 2\RPGame 2\obj\Debug\net8.0\RPGame 2.sourcelink.json
+C:\Users\Me\Downloads\Console-game-2-main\Console-game-2-main\RPGame 2\bin\Debug\net8.0\RPGame 2.exe
+C:\Users\Me\Downloads\Console-game-2-main\Console-game-2-main\RPGame 2\bin\Debug\net8.0\RPGame 2.deps.json
+C:\Users\Me\Downloads\Console-game-2-main\Console-game-2-main\RPGame 2\bin\Debug\net8.0\RPGame 2.runtimeconfig.json
+C:\Users\Me\Downloads\Console-game-2-main\Console-game-2-main\RPGame 2\bin\Debug\net8.0\RPGame 2.dll
+C:\Users\Me\Downloads\Console-game-2-main\Console-game-2-main\RPGame 2\bin\Debug\net8.0\RPGame 2.pdb
+C:\Users\Me\Downloads\Console-game-2-main\Console-game-2-main\RPGame 2\obj\Debug\net8.0\RPGame 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Me\Downloads\Console-game-2-main\Console-game-2-main\RPGame 2\obj\Debug\net8.0\RPGame 2.AssemblyInfoInputs.cache
+C:\Users\Me\Downloads\Console-game-2-main\Console-game-2-main\RPGame 2\obj\Debug\net8.0\RPGame 2.AssemblyInfo.cs
+C:\Users\Me\Downloads\Console-game-2-main\Console-game-2-main\RPGame 2\obj\Debug\net8.0\RPGame 2.csproj.CoreCompileInputs.cache
+C:\Users\Me\Downloads\Console-game-2-main\Console-game-2-main\RPGame 2\obj\Debug\net8.0\RPGame 2.dll
+C:\Users\Me\Downloads\Console-game-2-main\Console-game-2-main\RPGame 2\obj\Debug\net8.0\refint\RPGame 2.dll
+C:\Users\Me\Downloads\Console-game-2-main\Console-game-2-main\RPGame 2\obj\Debug\net8.0\RPGame 2.pdb
+C:\Users\Me\Downloads\Console-game-2-main\Console-game-2-main\RPGame 2\obj\Debug\net8.0\RPGame 2.genruntimeconfig.cache
+C:\Users\Me\Downloads\Console-game-2-main\Console-game-2-main\RPGame 2\obj\Debug\net8.0\ref\RPGame 2.dll
